@@ -17,7 +17,7 @@
 
 ## 👤 Sobre mí 
  
-🎓 Actualmente cursando mi **2º año** en **Ciencia e Ingeniería de Datos** en la ULPGC (Universidad de Las Palmas de Gran Canaria)
+🎓 Actualmente cursando mi **3.er año** en **Ciencia e Ingeniería de Datos** en la ULPGC (Universidad de Las Palmas de Gran Canaria)
 
 🚀 Apasionado por la **inteligencia artificial**, los **datos** y la **programación limpia**  
 💻 Aprendiendo **Python**, **R**, **Java** y **desarrollo de proyectos reales**  
