@@ -1,3 +1,5 @@
+**Language:** [English](README.md) | [Español](README.es.md)
+
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=aythamilorenzo&label=Profile%20views&color=0e75b6&style=flat" alt="aythamilorenzo" /> </p>
 
 <div align="center">
@@ -5,30 +7,30 @@
 </div>
 
 <h3 align="center">
-  Hola, soy Aythami Lorenzo 
+  Hi, I'm Aythami Lorenzo 
   <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 </h3>
 
 <p align="center">
-  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Ciencia%20de%20Datos;Ingeniería%20de%20Datos;Siempre%20aprendiendo%20cosas%20nuevas;Échale%20un%20vistazo%20a%20mi%20perfil&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
+  <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com/?lines=Data%20Science;Data%20Engineering;Always%20learning%20new%20things;Take%20a%20look%20at%20my%20profile&;ACfont=Fira%20Code&center=true&width=440&height=45"></a>
 </p>
 
 ---
 
-## 👤 Sobre mí 
+## 👤 About me 
  
-🎓 Actualmente cursando mi **3.er año** en **Ciencia e Ingeniería de Datos** en la ULPGC (Universidad de Las Palmas de Gran Canaria)
+🎓 Currently in my **3rd year** of **Data Science and Engineering** at ULPGC (University of Las Palmas of Gran Canaria)
 
-🚀 Apasionado por la **inteligencia artificial**, los **datos** y la **programación limpia**  
-💻 Aprendiendo **Python**, **R**, **Java** y **desarrollo de proyectos reales**  
-📊 Explorando **machine learning**, **análisis de datos**, y **estructuras de sistemas**  
-
-
-
-## 🛠️ Tecnologías y herramientas
+🚀 Passionate about **artificial intelligence**, **data** and **clean code**  
+💻 Learning **Python**, **R**, **Java** and **building real-world projects**  
+📊 Exploring **machine learning**, **data analysis** and **system structures**  
 
 
-[![Mis Habilidades](https://skillicons.dev/icons?i=r,py,java,git,github,md,vscode,idea,windows,linux,oracle&perline=4)](https://skillicons.dev)
+
+## 🛠️ Skills and tools
+
+
+[![My skills](https://skillicons.dev/icons?i=r,py,java,git,github,md,vscode,idea,windows,linux,oracle&perline=4)](https://skillicons.dev)
 
 
 
@@ -53,9 +55,3 @@
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=aythamilorenzo&layout=compact&langs_count=8&theme=algolia"/>
   </a>
 </p>
-
-
-
-
-
-
